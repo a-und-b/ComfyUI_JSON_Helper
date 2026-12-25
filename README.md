@@ -2,8 +2,6 @@
 
 # AB JSON Parse: JSON strings to JSON objects for ComfyUI
 
-**Turn JSON text into a JSON object that nodes with a JSON input accept.**
-
 <br />
 
 [![Star this repo](https://img.shields.io/github/stars/a-und-b/ComfyUI_JSON_Helper?style=for-the-badge&logo=github&label=Star&color=yellow)](https://github.com/a-und-b/ComfyUI_JSON_Helper/stargazers)
@@ -16,7 +14,8 @@
 
 <br />
 
-![AB JSON Parse turns a JSON text into an object, shown by Preview as Text](example_workflows/ab-json-parse-string-to-object-preview.png)
+<img src="assets/banner-readme.png" align="top" width="100%" alt="AB JSON Parse: Turn JSON text into a JSON object that nodes with a JSON input accept.">
+<img src="example_workflows/ab-json-parse-string-to-object-preview.png" align="top" width="100%" alt="AB JSON Parse turns a JSON text into an object, shown by Preview as Text">
 
 ---
 
